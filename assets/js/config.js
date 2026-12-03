@@ -122,5 +122,7 @@ window.YADEA_CONFIG = {
     confirmarOficial: 'Olá! Vim pelo site e quero confirmar se estou falando com o atendimento oficial da YADEA Campinas.',
     // Botão do hero da campanha (Black November, até a data do catalogo.js).
     black: 'Olá! Vim pelo site e quero aproveitar a Black November YADEA (Owin / DT3).',
+    // Botão do hero da Christmas Sale (evento de Natal, catalogo.js → YADEA_EVENTOS).
+    natal: 'Olá! Vim pelo site e quero aproveitar a YADEA Christmas Sale (Owin / DT3).',
   },
 };
