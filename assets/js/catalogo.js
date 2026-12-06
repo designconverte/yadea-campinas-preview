@@ -154,7 +154,7 @@ window.YADEA_EVENTOS = {
     palco: 'christmas-sale-palco.webp', mensagem: 'natal', origem: 'hero_natal',
   },
 };
-window.YADEA_CAMPANHA = { evento: 'christmas-sale', nome: 'Christmas Sale', ativa: true, ate: '2026-12-28' };
+window.YADEA_CAMPANHA = { evento: 'christmas-sale', nome: 'Christmas Sale', ativa: false, ate: '2026-12-28' };
 const PARCELA_21X = (parcela, extra = {}) => ({ vezes: 21, parcela, juros: true, ...extra });
 
 /* Ordem da vitrine (styleguide, seção 07). */
